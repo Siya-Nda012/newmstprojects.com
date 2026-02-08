@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewMSTProjects</title>
+	<link rel="icon" href="images/logo.jpeg">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <!-------------------Navbar------------------------------------->
+    <header class="header">
+        <a href="#" class="logo">
+          <img src="images/logo.jpeg" alt="">
+        <i>NEWMSTProjects</i>
+        </a>
+        <div class="fas fa-bars"></div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home">home</a></li>
+                <li><a href="#about">about</a></li>
+                <li><a href="#services">services</a></li>
+                <li><a href="#portfolio">portfolio</a></li>
+                <li><a href="#team">team</a></li>
+                <li><a href="#contact">contact</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+	
+	<!----------Hero Section--------------------->
+<section class="hero" id="home">
+  <video autoplay loop muted playsinline class="back-video">
+      <source src="videos/M (1).mp4" type="video/mp4">
+  </video>
+  <div class="hero-content">
+    <h1>
+      We specialize in <span id="typewriter"></span>
+    </h1>
+    <p>Aiming for client satisfaction through effective and efficient solutions.</p>
+    <a href="#services" class="btn">Get Started</a>
+    <a href="sign-up.html" class="btn-sign">Sign In</a>
+  </div>
+</section>
+
+<!---------About Section-------------->
+<section class="about" id="about">
+  <div class="about-container">
+    <div class="about-img">
+      <img src="images/logo.jpeg" alt="About Us">
+    </div>
+    <div class="about-text">
+        <h2 class="underline-title">About Us</h2>
+      <p>
+        At <span id="#">MST Projects</span>, we specialize in delivering cutting-edge technology 
+		services tailored for businesses and individuals. Our focus is on providing innovative, 
+		reliable, and future-ready IT solutions that drive growth, enhance efficiency, and
+		strengthen security. With a mission to bridge the gap between technology and business needs,
+		we empower organizations to unlock their full potential through smarter, more effective technology solutions.
+      <div class="more-text">
+        Our Mission
+
+        Our mission is to empower individuals, businesses, and communities through technology. We strive to create products and services that are not only innovative but also accessible and user-friendly.<br>
+        <span>What We Do</span>
+        <br>
+        We specialize in [specific areas of tech, e.g., AI, web development, cybersecurity, etc.]. Our team of experts works tirelessly to design, develop, and implement solutions that meet the unique needs of our clients.<br>
+        <span>Our Values</span>
+        <br>
+        Innovation: We believe in pushing the boundaries of what's possible with technology.
+        Integrity: We operate with transparency and honesty in all our interactions.
+        Collaboration: We work closely with our clients and partners to ensure successful outcomes.<br>
+        <span>Join Us</span>
+        <br>
+        If you're passionate about technology and innovation, we'd love to hear from you! Whether you're a potential client, partner, or team member, let's explore how we can work together to create something amazing.
+
+      </div>
+      </p>
+      <a onclick="toggleReadMore()" class="btn">Read More</a>
+    </div>
+  </div>
+</section>
+<!---------------------Services--------------->
+<section class="services" id="services">
+  <h2 class="underline-title">Our Services</h2>
+  <div class="services-container">
+    <div class="service-card">
+      <i class="fas fa-cloud"></i>
+      <h3>Cloud Solutions</h3>
+      <p>Scalable cloud infrastructure to power your business with flexibility and security.
+	  We provide all-round cloud solutions designed to make business operations more scalable, 
+	  flexible, and efficient. We help businesses transition and grow with confidence in a digital-first world.
+	  </p>
+    </div>
+    <div class="service-card">
+      <i class="fas fa-code"></i>
+      <h3>Web Development</h3>
+      <p>Custom websites and applications designed to deliver performance and great user experiences.
+	    We build custom, high-performance websites and applications tailored to your business needs.
+		Our solutions focus on responsive design, seamless user experience, etc.
+	  </p>
+    </div>
+    <div class="service-card">
+      <i class="fas fa-shield-alt"></i>
+      <h3>Cybersecurity</h3>
+      <p>Protect your data and systems with our advanced threat detection and prevention services.
+	    From risk assessment and vulnerability management to advanced threat detection, we ensure
+		your business operates securely and with confidence.
+	  </p>
+    </div>
+    <div class="service-card">
+      <i class="fas fa-laptop-code"></i>
+      <h3>IT Consulting</h3>
+      <p>Expert guidance to optimize technology and drive digital transformation for your company.
+	    Our IT consulting services help organizations optimize technology strategies, streamline 
+		operations, and implement solutions that align with business objectives.
+	  </p>
+    </div>
+  </div>
+</section>
+
+<!------------Portfolio Section---------->
+<section class="portfolio" id="portfolio">
+  <h2 class="underline-title">Our Portfolio</h2>
+  <div class="portfolio-container">
+    <div class="portfolio-card">
+      <img src="images/web.jpeg" alt="Project 1">
+      <div class="portfolio-info">
+        <h3>Web App Development</h3>
+        <p>Custom web application built for a fintech startup.</p>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <img src="images/cloud.jpeg" alt="Project 2">
+      <div class="portfolio-info">
+        <h3>Cloud Migration</h3>
+        <p>Seamless cloud migration for a global enterprise.</p>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <img src="images/cyber.jpeg" alt="Project 3">
+      <div class="portfolio-info">
+        <h3>Cybersecurity Audit</h3>
+        <p>Comprehensive security audit and threat prevention plan.</p>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <img src="images/mobileapp.jpeg" alt="Project 4">
+      <div class="portfolio-info">
+        <h3>Mobile App Design</h3>
+        <p>User-friendly mobile application for e-commerce platform.</p>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <img src="images/brand.jpg" alt="Project 4">
+      <div class="portfolio-info">
+        <h3>Brand Designer</h3>
+        <p>Focuses on creating brand identity like logos, color schemes, and visual styles.</p>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <img src="images/ux.jpg" alt="Project 4">
+      <div class="portfolio-info">
+        <h3>UI/UX Designer</h3>
+        <p>Works on the look and feel (Ul) and user journey (UX) of digital products.</p>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <img src="images/packaging.jpg" alt="Project 4">
+      <div class="portfolio-info">
+        <h3>Packaging Designer</h3>
+        <p>Designs the packaging of products to attract customers and reflect branding.</p>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <img src="images/print.jpg" alt="Project 4">
+      <div class="portfolio-info">
+        <h3>Print Designer</h3>
+        <p>Works on printed materials like brochures, flyers, posters, and magazines.</p>
+      </div>
+    </div>
+  </div>
+
+  <a onclick="toggleReadMore()" class="btn-web">View Web</a>
+</section>
+
+<!------------------Our Team----------------------->
+	<section class="team-section" id="team">
+    <h2 class="underline-title">Our Team</h2>
+    <div class="team-container">
+
+      <div class="team-card">
+        <img src="images/ceo.png" alt="James wick">
+        <h3>James Wick</h3>
+        <p>Web Developer</p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <div class="shape"></div>
+      </div>
+
+      <div class="team-card">
+        <img src="images/coo.png" alt="Zoey Johnson">
+        <h3>Zoey Johnson</h3>
+        <p>Mobile Developer</p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <div class="shape"></div>
+      </div>
+
+      <div class="team-card">
+        <img src="images/male.png" alt="Bryan Carter">
+        <h3>Bryan Carter</h3>
+        <p>Graphic Designer</p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <div class="shape"></div>
+      </div>
+
+      <div class="team-card">
+        <img src="images/female.png" alt="Rose Matthews">
+        <h3>Rose Matthews</h3>
+        <p>Web Designer</p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <div class="shape"></div>
+      </div>
+
+    </div>
+  </section>
+
+  
+  <!-----------------Feature--------------------->
+<section class="features" id="features">
+  <h2 class="underline-title">Why Choose Us</h2>
+  <div class="features-container">
+
+    <div class="feature-card">
+      <i class="fas fa-lightbulb"></i>
+      <h3>Innovation</h3>
+      <p>We deliver cutting-edge technology solutions that push boundaries and create value.</p>
+    </div>
+    <div class="feature-card">
+      <i class="fas fa-check-circle"></i>
+      <h3>Reliability</h3>
+      <p>Dependable IT services and support you can count on 24/7 for your business needs.</p>
+    </div>
+    <div class="feature-card">
+      <i class="fas fa-shield-alt"></i>
+      <h3>Security</h3>
+      <p>Advanced cybersecurity measures to protect your data and digital assets.</p>
+    </div>
+    <div class="feature-card">
+      <i class="fas fa-globe"></i>
+      <h3>Global Reach</h3>
+      <p>Serving clients across multiple countries, delivering scalable solutions worldwide.</p>
+    </div>
+
+  </div>
+</section>
+<!------------------Contact-------------------->
+    <section class="contact" id="contact">
+    <h2 class="underline-title">Get In Touch</h2>
+    <div class="contact-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d35761.73714453464!2d27.8658!3d-26.2485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e95a64c27c0ad03%3A0x1d42e9a8f24a8c4e!2sSoweto%2C%20South%20Africa!5e0!3m2!1sen!2sza!4v1726879831000!5m2!1sen!2sza"
+      width="100%"
+      height="400"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+      <form class="contact-form">
+        <input type="text" placeholder="Name" required>
+        <input type="tel" placeholder="Contact Number" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </section>
+<!----------------FAQ------------------->
+<section class="faq" id="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-container">
+    <div class="faq-item">
+      <button class="faq-question">
+        What services do you offer?
+        <span class="faq-toggle">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>We provide web development, cloud solutions, cybersecurity, IT consulting, etc. to businesses worldwide.</p>
+      </div>
+    </div>
+	<div class="faq-item">
+      <button class="faq-question">
+        How long it takes to design?
+        <span class="faq-toggle">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Project timelines vary based on complexity, but we are committed to efficient development and timely delivery. Usually,
+		the time limit of any assignment is normally dictated by the client.
+		</p>
+      </div>
+    </div>
+	<div class="faq-item">
+      <button class="faq-question">
+        When do I pay?
+        <span class="faq-toggle">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>For most projects, equal payments are made at the start, midway, and the end of the project, but we can work
+		with you to set up a schedule that meets your needs. </p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">
+        How can I get a quote for my project?
+        <span class="faq-toggle">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>You can contact us via the contact form, email, or phone. We’ll discuss your requirements and provide a tailored quote.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">
+        Do you provide support after project delivery?
+        <span class="faq-toggle">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Yes! We provide ongoing support, maintenance, and updates to ensure your systems run smoothly.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-----------------------Wave------------------->
+<div class="wave">
+  <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
+    <path d="M0,50 C360,150 1080,0 1440,50 L1440,150 L0,150 Z" fill="#000000"></path>
+  </svg>
+</div>
+
+<!-----------------Footer-------------------------->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>MST Projects</h3>
+      <p>Our expertise lies in web development, cloud, cybersecurity, IT consulting etc.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Our Services</h4>
+      <ul>
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">Cloud Services</a></li>
+        <li><a href="#">Cybersecurity</a></li>
+        <li><a href="#">IT Consulting</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Connect with Us</h4>
+	    <p>
+        65  Center Avenue</br>
+        Fresno, Soweto</br>
+        South Africa </br>
+        <strong>Phone:</strong> +27 60 962 6500</br>
+        <strong>Email:</strong> newmstprojects@gmail.com</br>
+      </p></br>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 NEWMSTProjects | All Rights Reserved</p>
+  </div>
+</footer>
+
+<!--------------hero---------------->
+<script>
+const words = ["Web Development", "IT consulting", "cybersecurity" , "Graphic Desings"];
+let i = 0;
+let j = 0;
+let currentWord = "";
+let isDeleting = false;
+const speed = 150; // typing speed
+const eraseSpeed = 100;
+const delayBetweenWords = 2000; // pause before deleting
+
+function typeWriter() {
+  currentWord = words[i];
+  let display = document.getElementById("typewriter");
+
+  if (!isDeleting) {
+    display.textContent = currentWord.substring(0, j + 1);
+    j++;
+
+    if (j === currentWord.length) {
+      isDeleting = true;
+      setTimeout(typeWriter, delayBetweenWords);
+      return;
+    }
+  } else {
+    display.textContent = currentWord.substring(0, j - 1);
+    j--;
+
+    if (j === 0) {
+      isDeleting = false;
+      i = (i + 1) % words.length;
+    }
+  }
+
+  setTimeout(typeWriter, isDeleting ? eraseSpeed : speed);
+}
+
+// Start typing effect
+document.addEventListener("DOMContentLoaded", typeWriter);
+</script>
+
+<script>
+  function toggleReadMore(){
+    var moreText = document.querySelector('.more-text');
+    var btn = document.querySelector('.btn');
+    if (moreText.style.display === 'none'){
+      moreText.style.display = 'inline';
+      btn.textContent = 'Read Less';
+    } else {
+      moreText.style.display = 'none';
+      btn.textContent = 'Read More';
+    }
+  }
+  document.addEventListener('DOMContentLoaded',(event)=>{
+    document.querySelector('.more-text').style.display = 'none';
+  });
+</script>
+
+
+
+<!-------------------Portfolio--------------->
+<!-- Minimal JS to make keyboard "Enter" open primary action for accessibility -->
+<script>
+document.addEventListener('keydown', function(e){
+if(e.key === 'Enter'){
+var el = document.activeElement;
+if(el && el.classList.contains('card')){
+var link = el.querySelector('.btn');
+if(link) link.click();
+}
+}
+});
+</script>
+	<!----------FAQ-------------->
+	<script>
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach(item => {
+  const question = item.querySelector('.faq-question');
+  const answer = item.querySelector('.faq-answer');
+  const toggle = item.querySelector('.faq-toggle');
+
+  question.addEventListener('click', () => {
+    if (answer.style.maxHeight) {
+      // Close if open
+      answer.style.maxHeight = null;
+      toggle.textContent = '+';
+    } else {
+      // Close others
+      faqItems.forEach(i => {
+        i.querySelector('.faq-answer').style.maxHeight = null;
+        i.querySelector('.faq-toggle').textContent = '+';
+      });
+      // Open clicked
+      answer.style.maxHeight = answer.scrollHeight + "px";
+      toggle.textContent = '−';
+    }
+  });
+});
+</script>
+	</body>
+</html>
